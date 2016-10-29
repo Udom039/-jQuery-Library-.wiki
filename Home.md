@@ -183,6 +183,7 @@ Before : >>>
 
 
 After: >>> 
+
 ![3](https://farm6.staticflickr.com/5622/30553943621_497152ce94_m.jpg) 
 
 
@@ -205,6 +206,7 @@ Before : >>>
 
 
 After: >>> 
+
 ![5](https://farm6.staticflickr.com/5753/30553943731_8b4d5f4aae_b.jpg) 
 
 •  Sample Code
@@ -225,6 +227,7 @@ Before : >>>
 ![7](https://farm6.staticflickr.com/5803/30524994082_28d2af51ca_b.jpg) 
 
 After: >>> 
+
 ![7](https://farm6.staticflickr.com/5789/30524994112_38bfcb68fa_b.jpg)
  
 
