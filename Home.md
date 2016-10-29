@@ -74,6 +74,7 @@ Before : >>>
  ![10](https://farm6.staticflickr.com/5346/30008894594_4f9bd59ccc_b.jpg)
 
 After: >>> 
+
  ![11](https://farm6.staticflickr.com/5445/30340923410_bab90332bc_m.jpg)
 
 •Sample Code
@@ -93,6 +94,7 @@ Before : >>>
 ![1](https://farm6.staticflickr.com/5788/30605201406_ac341e7e06_m.jpg)
 
 After: >>> 
+
 ![1](https://farm6.staticflickr.com/5648/30009666104_4c2a7995fc_m.jpg)
 
 •Sample Code
@@ -111,6 +113,7 @@ Before : >>>
 ![2](https://farm6.staticflickr.com/5560/30007794203_f2d7b6c646_m.jpg)
 
 After: >>> 
+
 ![2](https://farm6.staticflickr.com/5689/30553337291_e70f9c0cc3_b.jpg)
 
 •Sample Code
