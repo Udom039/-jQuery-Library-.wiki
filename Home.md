@@ -153,6 +153,7 @@ After: >>>
 •  หน้าจอการแสดงผลลัพธ์
 
 Before : >>>	
+
 ![2](https://farm6.staticflickr.com/5771/30524993542_2825a68b3f_m.jpg) 
 
 
@@ -176,6 +177,7 @@ After: >>>
 •  หน้าจอการแสดงผลลัพธ์
 
 Before : >>>	
+
 ![3](https://farm6.staticflickr.com/5579/30524993762_c3f50490f9_m.jpg) 
 
 
@@ -197,6 +199,7 @@ After: >>>
 •  หน้าจอการแสดงผลลัพธ์
 
 Before : >>>	
+
 ![5](https://farm6.staticflickr.com/5753/30553943731_8b4d5f4aae_b.jpg) 
 
 
@@ -217,6 +220,7 @@ After: >>>
 •  หน้าจอการแสดงผลลัพธ์
 
 Before : >>>	
+
 ![7](https://farm6.staticflickr.com/5803/30524994082_28d2af51ca_b.jpg) 
 
 After: >>> 
