@@ -157,8 +157,8 @@ Before : >>>
 ![2](https://farm6.staticflickr.com/5771/30524993542_2825a68b3f_m.jpg) 
 
 
-
 After: >>> 
+
 ![2](https://farm6.staticflickr.com/5802/30641996195_36967ede5c_m.jpg) 
 
 •  Sample Code
