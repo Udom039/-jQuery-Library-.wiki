@@ -31,8 +31,9 @@ Before : >>>
 
 After: >>> 
 ![5](https://farm6.staticflickr.com/5491/30340923230_157f5d3739_b.jpg) 
-![6](https://farm6.staticflickr.com/5752/30552673481_6c6f4d6a38_m.jpg)
 
+![6](https://farm6.staticflickr.com/5514/30523745132_05df2d8faf_b.jpg)
+ 
 • Sample Code
 ![7](https://farm6.staticflickr.com/5698/30008894304_94d7fc3c83_b.jpg)
  
