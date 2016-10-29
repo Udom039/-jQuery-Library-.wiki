@@ -10,10 +10,8 @@ jQuery Effects
 
 Before : >>>	
 ![1](https://farm6.staticflickr.com/5821/30604401856_0cd33e57f2_b.jpg)
- 
 After: >>> 
 ![2](https://farm6.staticflickr.com/5829/30340923030_975a2b7461_b.jpg)
-
 •Sample Code
  ![3](https://farm6.staticflickr.com/5328/30008894104_787868e735_b.jpg)
 
