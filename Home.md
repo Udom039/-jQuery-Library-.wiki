@@ -1,4 +1,4 @@
-jQuery Effects
+* # jQuery Effects
 
 1 .animate () - Effects, jQuery
 
