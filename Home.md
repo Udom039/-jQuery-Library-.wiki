@@ -70,8 +70,10 @@ After: >>>
 •	ตัวอย่างการใช้งานเบื้องต้น
 .fadeTo() เป็นการใช้ Effects กับ .fadeTo() ใช้ในการปรับหรือแสดงความชัดของ element ที่อ้างถึง ในรูปแบบต่าง ๆ  ตัวอย่างเมื่อเรา กด Click this paragraph to see it fade จะเห็นถึงการเปลี่ยนแปลง
 •	หน้าจอการแสดงผลลัพธ์
+
 Before : >>>	
- 
+ ![10](https://farm6.staticflickr.com/5346/30008894594_4f9bd59ccc_b.jpg)
 After: >>> 
- 
+ ![11](https://farm6.staticflickr.com/5445/30340923410_bab90332bc_m.jpg)
 •	Sample Code
+![12](https://farm6.staticflickr.com/5794/30008894754_769c38dd03_b.jpg)
