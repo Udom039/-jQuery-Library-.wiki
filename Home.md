@@ -7,18 +7,15 @@ jQuery Effects
 •	ตัวอย่างการใช้งานเบื้องต้น
 	animate() คือ คำสั่งของ jQuery ในหมวดของ Effects มีไว้สำหรับการสร้าง Animation หรือสร้างการเคลื่อนไหวให้กับ Elements ต่าง ๆ ที่ต้องการ ตัวอย่างเป็นการใช้ event กับ animate เพื่อควบคุมการทำงาน และการเคลื่อนไหว
 •	หน้าจอการแสดงผลลัพธ์
+
 Before : >>>	
 ![1](https://farm6.staticflickr.com/5821/30604401856_0cd33e57f2_b.jpg)
  
 After: >>> 
 ![2](https://farm6.staticflickr.com/5829/30340923030_975a2b7461_b.jpg)
 
-
-
-
 •	Sample Code
  ![3](https://farm6.staticflickr.com/5328/30008894104_787868e735_b.jpg)
-
 
 
 2 .delay () - Effects , jQuery
@@ -28,20 +25,20 @@ After: >>>
 •	ตัวอย่างการใช้งานเบื้องต้น
 	.delay() เป็นการใช้ Effects กับ .delay() สำหรับ delay() ตั้งค่าตัวจับเวลาเพื่อหน่วงเวลาการทำงานของรายการคิวถัดไป ตัวอย่างเป็นการใช้ event กับ delay เพื่อ delay หรือหน่วงเวลา
 •	หน้าจอการแสดงผลลัพธ์
+
 Before : >>>	
 ![4](https://farm6.staticflickr.com/5514/30523745132_05df2d8faf_b.jpg) 
 After: >>> 
+
 ![5](https://farm6.staticflickr.com/5491/30340923230_157f5d3739_b.jpg) 
  
 ![6](https://farm6.staticflickr.com/5752/30552673481_6c6f4d6a38_m.jpg)
 
 
-
-
-
-•	Sample Code
+• Sample Code
 ![7](https://farm6.staticflickr.com/5698/30008894304_94d7fc3c83_b.jpg)
  
+
 3.fadeIn() - Effects , jQuery
 
 •	วิธีการติดตั้ง
@@ -49,11 +46,9 @@ After: >>>
 •	ตัวอย่างการใช้งานเบื้องต้น
 	.fadeIn() เป็นการใช้ Effects กับ .fadeIn() สำหรับ fadeIn() แสดงคุณสมบัติของ element ให้ค่อย ๆ จางลง ตัวอย่างเป็นการใช้ event กับ fadeIn 
 •	หน้าจอการแสดงผลลัพธ์
+
 Before : >>>	
- 
 ![7](https://farm6.staticflickr.com/5768/30523745292_627d60827f_b.jpg)
-
-
 
 
 After: >>> 
@@ -61,6 +56,7 @@ After: >>>
 •	Sample Code
  
 ![9](https://farm6.staticflickr.com/5532/30008894574_835571aa03_b.jpg)
+
 
 
 4 .fadeTo() - Effects , jQuery
@@ -73,7 +69,9 @@ After: >>>
 
 Before : >>>	
  ![10](https://farm6.staticflickr.com/5346/30008894594_4f9bd59ccc_b.jpg)
+
 After: >>> 
  ![11](https://farm6.staticflickr.com/5445/30340923410_bab90332bc_m.jpg)
+
 •	Sample Code
 ![12](https://farm6.staticflickr.com/5794/30008894754_769c38dd03_b.jpg)
