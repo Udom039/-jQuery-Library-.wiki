@@ -8,6 +8,7 @@ jQuery Effects
 	animate() คือ คำสั่งของ jQuery ในหมวดของ Effects มีไว้สำหรับการสร้าง Animation หรือสร้างการเคลื่อนไหวให้กับ Elements ต่าง ๆ ที่ต้องการ ตัวอย่างเป็นการใช้ event กับ animate เพื่อควบคุมการทำงาน และการเคลื่อนไหว
 
 •  หน้าจอการแสดงผลลัพธ์
+
 Before : >>>	
 ![1](https://farm6.staticflickr.com/5821/30604401856_0cd33e57f2_b.jpg)
 After: >>> 
