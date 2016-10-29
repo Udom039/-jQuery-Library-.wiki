@@ -14,7 +14,7 @@ Before : >>>
 After: >>> 
 ![2](https://farm6.staticflickr.com/5829/30340923030_975a2b7461_b.jpg)
 
-•	Sample Code
+•Sample Code
  ![3](https://farm6.staticflickr.com/5328/30008894104_787868e735_b.jpg)
 
 
@@ -28,12 +28,10 @@ After: >>>
 
 Before : >>>	
 ![4](https://farm6.staticflickr.com/5514/30523745132_05df2d8faf_b.jpg) 
+
 After: >>> 
-
 ![5](https://farm6.staticflickr.com/5491/30340923230_157f5d3739_b.jpg) 
- 
 ![6](https://farm6.staticflickr.com/5752/30552673481_6c6f4d6a38_m.jpg)
-
 
 • Sample Code
 ![7](https://farm6.staticflickr.com/5698/30008894304_94d7fc3c83_b.jpg)
