@@ -39,22 +39,24 @@ After: >>>
 ![7](https://farm6.staticflickr.com/5698/30008894304_94d7fc3c83_b.jpg)
  
 
+
 3.fadeIn() - Effects , jQuery
 
-•วิธีการติดตั้ง
+•  วิธีการติดตั้ง
 
-•ตัวอย่างการใช้งานเบื้องต้น
+•  ตัวอย่างการใช้งานเบื้องต้น
 	.fadeIn() เป็นการใช้ Effects กับ .fadeIn() สำหรับ fadeIn() แสดงคุณสมบัติของ element ให้ค่อย ๆ จางลง ตัวอย่างเป็นการใช้ event กับ fadeIn 
-•หน้าจอการแสดงผลลัพธ์
+
+•  หน้าจอการแสดงผลลัพธ์
 
 Before : >>>	
 ![7](https://farm6.staticflickr.com/5768/30523745292_627d60827f_b.jpg)
 
 
 After: >>> 
- ![8](https://farm6.staticflickr.com/5711/30523745442_c87426dfde_m.jpg)
+![8](https://farm6.staticflickr.com/5711/30523745442_c87426dfde_m.jpg)
 
-•	Sample Code
+•  Sample Code
 ![9](https://farm6.staticflickr.com/5532/30008894574_835571aa03_b.jpg)
 
 
