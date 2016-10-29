@@ -19,21 +19,17 @@ After: >>>
 
 2 .delay () - Effects , jQuery
 
-•วิธีการติดตั้ง
+•  วิธีการติดตั้ง
 
-•ตัวอย่างการใช้งานเบื้องต้น
+•  ตัวอย่างการใช้งานเบื้องต้น
 	.delay() เป็นการใช้ Effects กับ .delay() สำหรับ delay() ตั้งค่าตัวจับเวลาเพื่อหน่วงเวลาการทำงานของรายการคิวถัดไป ตัวอย่างเป็นการใช้ event กับ delay เพื่อ delay หรือหน่วงเวลา
-•หน้าจอการแสดงผลลัพธ์
+•  หน้าจอการแสดงผลลัพธ์
 
 Before : >>>	
 ![4](https://farm6.staticflickr.com/5514/30523745132_05df2d8faf_b.jpg) 
-
-After: >>>
- 
+After: >>> 
 ![5](https://farm6.staticflickr.com/5491/30340923230_157f5d3739_b.jpg) 
-
-![6](https://farm6.staticflickr.com/5514/30523745132_05df2d8faf_b.jpg)
- 
+![6](https://farm6.staticflickr.com/5514/30523745132_05df2d8faf_b.jpg) 
 • Sample Code
 ![7](https://farm6.staticflickr.com/5698/30008894304_94d7fc3c83_b.jpg)
  
