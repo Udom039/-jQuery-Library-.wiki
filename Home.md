@@ -29,8 +29,6 @@ After: >>>
 Before : >>>	
 ![4](https://farm6.staticflickr.com/5514/30523745132_05df2d8faf_b.jpg) 
 
-
-
 After: >>> 
 
 ![5](https://farm6.staticflickr.com/5491/30340923230_157f5d3739_b.jpg) 
