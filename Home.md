@@ -75,3 +75,34 @@ After: >>>
 
 •	Sample Code
 ![12](https://farm6.staticflickr.com/5794/30008894754_769c38dd03_b.jpg)
+
+
+
+5 .hide() - Effects , jQuery
+
+•	วิธีการติดตั้ง
+
+•	ตัวอย่างการใช้งานเบื้องต้น
+	.hide() เป็นการใช้ Effects กับ .hide() ใช้สำหรับซ่อน หรือ hide ตัว element อ้างถึง ซึ่งตรงกันข้ามกับ .show() ตัวอย่างเป็นการซ่อนข้อความเมื่อมีการกดclick
+•	หน้าจอการแสดงผลลัพธ์
+
+Before : >>>	
+ 
+After: >>> 
+ 
+•Sample Code
+ 
+
+6.show() - Effects , jQuery
+
+•	วิธีการติดตั้ง
+
+•	ตัวอย่างการใช้งานเบื้องต้น
+	.show() เป็นการใช้ Effects กับ .show() ใช้สำหรับแสดง หรือ show element ซึ่ง ตรงกันข้ามกับ .hide()ตัวอย่างเป็นการกดปุ่มbutton แล้วจะโชว์ข้อมูลออกมา
+•	หน้าจอการแสดงผลลัพธ์
+
+Before : >>>	
+ 
+After: >>> 
+ 
+•Sample Code
