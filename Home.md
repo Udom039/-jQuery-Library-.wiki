@@ -55,7 +55,7 @@ Before : >>>
 
 After: >>> 
 
-![8](https://farm6.staticflickr.com/5711/30523745442_c87426dfde_m.jpg)
+![2](https://farm6.staticflickr.com/5711/30076711063_9af4688af6_m.jpg)
 
 •  Sample Code
 ![9](https://farm6.staticflickr.com/5532/30008894574_835571aa03_b.jpg)
