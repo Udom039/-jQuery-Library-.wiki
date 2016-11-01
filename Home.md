@@ -57,7 +57,7 @@ After: >>>
 ![1](https://farm6.staticflickr.com/5711/30076711063_9af4688af6_m.jpg)
 
 •  Sample Code
-![9](https://farm6.staticflickr.com/5532/30008894574_835571aa03_b.jpg)
+![1](https://farm6.staticflickr.com/5585/30622654581_218417d6fe_b.jpg)
 
 
 
@@ -71,14 +71,14 @@ After: >>>
 •หน้าจอการแสดงผลลัพธ์
 
 Before : >>>	
- ![10](https://farm6.staticflickr.com/5346/30008894594_4f9bd59ccc_b.jpg)
+![1](https://farm6.staticflickr.com/5809/30079023294_7d4d974707_b.jpg)
 
 After: >>> 
 
- ![11](https://farm6.staticflickr.com/5445/30340923410_bab90332bc_m.jpg)
+![1](https://farm6.staticflickr.com/5547/30079023314_2533498a6e_m.jpg)
 
 •Sample Code
-![12](https://farm6.staticflickr.com/5794/30008894754_769c38dd03_b.jpg)
+![1](https://farm6.staticflickr.com/5601/30410707760_1c9bbd3cea_b.jpg)
 
 
 
@@ -92,14 +92,14 @@ After: >>>
 •หน้าจอการแสดงผลลัพธ์
 
 Before : >>>	
-![1](https://farm6.staticflickr.com/5788/30605201406_ac341e7e06_m.jpg)
+![1](https://farm6.staticflickr.com/5607/30079023454_5f8582e96c_m.jpg)
 
 After: >>> 
 
-![1](https://farm6.staticflickr.com/5648/30009666104_4c2a7995fc_m.jpg)
+![1](https://farm6.staticflickr.com/5785/30076711333_086f8b78c6_m.jpg)
 
 •Sample Code
-![1](https://farm6.staticflickr.com/5810/30553337241_5ce75683c5_b.jpg)
+![1](https://farm6.staticflickr.com/5330/30410707870_1f540b5f4c_b.jpg)
 
 
 6.show() - Effects , jQuery
@@ -112,14 +112,14 @@ After: >>>
 •หน้าจอการแสดงผลลัพธ์
 
 Before : >>>	
-![2](https://farm6.staticflickr.com/5560/30007794203_f2d7b6c646_m.jpg)
+![1](https://farm6.staticflickr.com/5561/30079023604_d420626ba4_m.jpg)
 
 After: >>> 
 
-![2](https://farm6.staticflickr.com/5689/30553337291_e70f9c0cc3_b.jpg)
+![1](https://farm6.staticflickr.com/5661/30079023614_f05e749159_b.jpg)
 
 •Sample Code
-![2](https://farm6.staticflickr.com/5814/30524357612_3aa16db93b_b.jpg)
+![1](https://farm6.staticflickr.com/5450/30410708110_18a2783f62_b.jpg)
 
 
 7 .slide Toggle () Effects , jQuery
@@ -131,14 +131,14 @@ After: >>>
 •  หน้าจอการแสดงผลลัพธ์
 
 Before : >>>	
-![1](https://farm6.staticflickr.com/5772/30553943101_e8c0df85f8_b.jpg)
+![1](https://farm6.staticflickr.com/5719/30410708780_1934d15169_b.jpg)
 
 After: >>> 
 
-![1](https://farm6.staticflickr.com/5463/30524993452_211f277d0f_b.jpg) 
+![1](https://farm6.staticflickr.com/5458/30076712243_336006238d_b.jpg)
 
 •  Sample Code
-![1](https://farm6.staticflickr.com/5541/30342187600_94e9a4e080_b.jpg) 
+![1](https://farm6.staticflickr.com/5606/30711182865_c54e3c1b37_b.jpg)
 
 
 
@@ -153,15 +153,15 @@ After: >>>
 
 Before : >>>	
 
-![2](https://farm6.staticflickr.com/5771/30524993542_2825a68b3f_m.jpg) 
+![1](https://farm6.staticflickr.com/5665/30079024314_345e49c7b4_m.jpg)
 
 
 After: >>> 
 
-![2](https://farm6.staticflickr.com/5802/30641996195_36967ede5c_m.jpg) 
+![1](https://farm6.staticflickr.com/5345/30410709010_26487db1d0_m.jpg)
 
 •  Sample Code
-![2](https://farm6.staticflickr.com/5533/30524993962_9b17d03a00_z.jpg) 
+![1](https://farm6.staticflickr.com/5448/30410708270_7120600d55_z.jpg)
 
 
 
@@ -178,16 +178,16 @@ After: >>>
 
 Before : >>>	
 
-![3](https://farm6.staticflickr.com/5579/30524993762_c3f50490f9_m.jpg) 
+![1](https://farm6.staticflickr.com/5695/30079023754_e52f23567a_m.jpg)
 
 
 After: >>> 
 
-![3](https://farm6.staticflickr.com/5622/30553943621_497152ce94_m.jpg) 
+![1](https://farm6.staticflickr.com/5526/30622655421_ae63b98e04_m.jpg)
 
 
 •  Sample Code
-![3](https://farm6.staticflickr.com/5491/30342187760_d212bfa7df_z.jpg)
+![1](https://farm6.staticflickr.com/5513/30076711863_9431c60c65_z.jpg)
  
 
 10 .jQuery.fx.off - Effects , jQuery
@@ -201,15 +201,15 @@ After: >>>
 
 Before : >>>	
 
-![5](https://farm6.staticflickr.com/5753/30553943731_8b4d5f4aae_b.jpg) 
+![1](https://farm6.staticflickr.com/5718/30711182475_978731412f_b.jpg)
 
 
 After: >>> 
 
-![5](https://farm6.staticflickr.com/5753/30553943731_8b4d5f4aae_b.jpg) 
+![1](https://farm6.staticflickr.com/5477/30622655671_3b36f892d5_b.jpg)
 
 •  Sample Code
-![5](https://farm6.staticflickr.com/5321/30553943971_d76c300f9a_b.jpg) 
+![1](https://farm6.staticflickr.com/5788/30410708470_74e789c39e_b.jpg)
 
 
 11.fadeOut() - Effects , jQuery
@@ -223,14 +223,14 @@ After: >>>
 
 Before : >>>	
 
-![7](https://farm6.staticflickr.com/5803/30524994082_28d2af51ca_b.jpg) 
+![1](https://farm6.staticflickr.com/5665/30410708600_75279c19cf_b.jpg)
 
 After: >>> 
 
-![7](https://farm6.staticflickr.com/5789/30524994112_38bfcb68fa_b.jpg)
+![1](https://farm6.staticflickr.com/5813/30079024044_780f7347d1_b.jpg)
  
 
 •  Sample Code
-![7](https://farm6.staticflickr.com/5772/30342188020_af8c037bef_b.jpg) 
+![1](https://farm6.staticflickr.com/5458/30076712133_0bd2bc8f7b_b.jpg)
 
 
