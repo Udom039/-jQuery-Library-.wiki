@@ -27,16 +27,16 @@ After: >>>
 •  หน้าจอการแสดงผลลัพธ์
 
 Before : >>>	
-![4](https://farm6.staticflickr.com/5514/30523745132_05df2d8faf_b.jpg) 
+![1](https://farm6.staticflickr.com/5784/30674398156_0ed255f3a1_b.jpg)
 
 After: >>> 
 
-![5](https://farm6.staticflickr.com/5491/30340923230_157f5d3739_b.jpg) 
+![1](https://farm6.staticflickr.com/5721/30674398086_8cf90e16d6_b.jpg)
 
-![6](https://farm6.staticflickr.com/5514/30523745132_05df2d8faf_b.jpg) 
+![1](https://farm6.staticflickr.com/5784/30674398156_0ed255f3a1_b.jpg)
 
 • Sample Code
-![7](https://farm6.staticflickr.com/5698/30008894304_94d7fc3c83_b.jpg)
+![1](https://farm6.staticflickr.com/5546/30674398476_3903ed5035_b.jpg)
  
 
 
@@ -50,12 +50,11 @@ After: >>>
 •  หน้าจอการแสดงผลลัพธ์
 
 Before : >>>	
-![7](https://farm6.staticflickr.com/5768/30523745292_627d60827f_b.jpg)
-
+![1](https://farm6.staticflickr.com/5627/30410707000_bae609c5e1_b.jpg)
 
 After: >>> 
 
-![2](https://farm6.staticflickr.com/5711/30076711063_9af4688af6_m.jpg)
+![1](https://farm6.staticflickr.com/5711/30076711063_9af4688af6_m.jpg)
 
 •  Sample Code
 ![9](https://farm6.staticflickr.com/5532/30008894574_835571aa03_b.jpg)
