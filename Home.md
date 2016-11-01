@@ -10,11 +10,11 @@
 •  หน้าจอการแสดงผลลัพธ์
 
 Before : >>>	
-![1](https://farm6.staticflickr.com/5821/30604401856_0cd33e57f2_b.jpg)
+![2](https://farm6.staticflickr.com/5539/30622653441_118ab78fa1_b.jpg)
 After: >>> 
-![2](https://farm6.staticflickr.com/5829/30340923030_975a2b7461_b.jpg)
+![2](https://farm6.staticflickr.com/5716/30622653531_58f40a98df_b.jpg)
 •Sample Code
- ![3](https://farm6.staticflickr.com/5328/30008894104_787868e735_b.jpg)
+![2](https://farm6.staticflickr.com/5685/30674398066_dfdf342fc8_b.jpg)
 
 
 2 .delay () - Effects , jQuery
