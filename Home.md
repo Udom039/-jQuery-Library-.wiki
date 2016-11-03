@@ -3,8 +3,11 @@
 1 .animate () - Effects, jQuery
 
 •  วิธีการติดตั้ง
+
 1.
 ![1](https://farm6.staticflickr.com/5539/30655904141_56502e9cdf_c.jpg)
+
+
 
 
 
