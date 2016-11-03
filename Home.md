@@ -1,8 +1,7 @@
 **jQuery Effects**
 
-1 .animate () - Effects, jQuery
 
-•  วิธีการติดตั้ง
+ วิธีการติดตั้ง
 
 1.
 ![1](https://farm6.staticflickr.com/5539/30655904141_56502e9cdf_c.jpg)
@@ -11,6 +10,7 @@
 ![1](https://farm6.staticflickr.com/5529/30744086055_cddf78a690_c.jpg)
 
 
+1 .animate () - Effects, jQuery
 
 •  ตัวอย่างการใช้งานเบื้องต้น
    animate() คือ คำสั่งของ jQuery ในหมวดของ Effects มีไว้สำหรับการสร้าง Animation หรือสร้างการเคลื่อนไหวให้กับ Elements ต่าง ๆ ที่ต้องการ ตัวอย่างเป็นการใช้ event กับ animate เพื่อควบคุมการทำงาน และการเคลื่อนไหว
