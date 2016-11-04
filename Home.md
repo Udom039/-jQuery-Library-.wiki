@@ -17,8 +17,11 @@
 
 ภาพรวมของ animate()
 1. ใช้คำสั่ง $('[Target_Element]').animate({'[Direction]':'[Value]'}) สำหรับการสร้าง Animate 
+
 2. Elements ที่จะมาสร้าง Elements นั้นแนะนำให้กำหนด CSS Attribute Position เป็น Relative
+
 3. หากต้องการเลื่อนด้านซ้าย และด้านขวาให้กำหนด Direction เป็น Left 
+
 4. หากต้องการเลื่อนด้านบน และด้านล่างให้กำหนด Direction เป็น Top
 
 •  หน้าจอการแสดงผลลัพธ์
