@@ -11,7 +11,7 @@
 ![1](https://farm6.staticflickr.com/5529/30744086055_cddf78a690_c.jpg)
 
 
-1 .animate () - Effects, jQuery
+**## 1 .animate () - Effects, jQuery**
 
 •  ตัวอย่างการใช้งานเบื้องต้น
    animate() คือ คำสั่งของ jQuery ในหมวดของ Effects มีไว้สำหรับการสร้าง Animation หรือสร้างการเคลื่อนไหวให้กับ Elements ต่าง ๆ ที่ต้องการ ตัวอย่างเป็นการใช้ event กับ animate เพื่อควบคุมการทำงาน และการเคลื่อนไหว
@@ -36,7 +36,7 @@ After: >>>
 ![2](https://farm6.staticflickr.com/5685/30674398066_dfdf342fc8_b.jpg)
 
 
-2 .delay () - Effects , jQuery
+**## 2 .delay () - Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -64,7 +64,7 @@ After: >>>
  
 
 
-3.fadeIn() - Effects , jQuery
+**## 3.fadeIn() - Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -92,7 +92,7 @@ After: >>>
 
 
 
-4 .fadeTo() - Effects , jQuery
+**## 4 .fadeTo() - Effects , jQuery**
 
 
 •ตัวอย่างการใช้งานเบื้องต้น
@@ -112,7 +112,7 @@ After: >>>
 
 
 
-5 .hide() - Effects , jQuery
+**## 5 .hide() - Effects , jQuery**
 
 
 •ตัวอย่างการใช้งานเบื้องต้น
@@ -137,7 +137,7 @@ After: >>>
 ![1](https://farm6.staticflickr.com/5330/30410707870_1f540b5f4c_b.jpg)
 
 
-6.show() - Effects , jQuery
+**## 6.show() - Effects , jQuery**
 
 
 •ตัวอย่างการใช้งานเบื้องต้น
@@ -162,21 +162,19 @@ After: >>>
 ![1](https://farm6.staticflickr.com/5450/30410708110_18a2783f62_b.jpg)
 
 
-7 .slide Toggle () Effects , jQuery
+**## 7 .slide Toggle () Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
 	.slideToggle() เป็นการใช้ Effects กับ .slideToggle() ใช้สำหรับการสลับการทำงาน เลื่อนขึ้น เลื่อนลง ระหว่าง slideUp กับ slideDown ตัวอย่างเป็นการกดปุ่ม Toggle แล้วข้อความจะสไลด์ขึ้นไปกดอิกทีจะลงมา
 
-ภาพรวมของ toggle()
+ภาพรวมของ slideToggle
 
-1. เป็นคำสั่งสำหรับการแสดง และการซ้อน Elements ที่ต้องการ 
+1. ใช้สำหรับการซ้อน และแสดง Elements ด้วย Effect แบบ Slide Up และ Slide Down
 
-2. ใช้คำสั่ง $('[Target_Element]').toggle('[Duration]') 
+2. รูปแบบการใช้งานคือ $('[Target_Element]').slideToggle('[Duration]') 
 
-3. มีความแตกต่างจากคำสั่ง show() และ hide() ตรงที่ คำสั่ง toggle() จะรวมคำสั่งทั้ง 2 เข้าไว้ด้วยกัน
-
-4. คำสั่งมี Parameter ที่สำคัญคือ duration (ระยะเวลา), easing (ข้อมูลที่ใช้สำหรับการสื่อสาร) และ callback (Function สำหรับการตอบกลับหลังการประมวลเสร็จ)
+3. คำสั่งมี Parameter ที่สำคัญคือ duration (ระยะเวลา), easing (ข้อมูลที่ใช้สำหรับการสื่อสาร) และ callback (Function สำหรับการตอบกลับหลังการประมวลเสร็จ)
 
 •  หน้าจอการแสดงผลลัพธ์
 
@@ -192,7 +190,7 @@ After: >>>
 
 
 
-8 .stop () Effects , jQuery
+**## 8 .stop () Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -215,7 +213,7 @@ After: >>>
 
 
 
-9 .queue() Effects , jQuery
+**## 9 .queue() Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -238,7 +236,7 @@ After: >>>
 ![1](https://farm6.staticflickr.com/5513/30076711863_9431c60c65_z.jpg)
  
 
-10 .jQuery.fx.off - Effects , jQuery
+**## 10 .jQuery.fx.off - Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -259,7 +257,7 @@ After: >>>
 ![1](https://farm6.staticflickr.com/5788/30410708470_74e789c39e_b.jpg)
 
 
-11.fadeOut() - Effects , jQuery
+**## 11.fadeOut() - Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
