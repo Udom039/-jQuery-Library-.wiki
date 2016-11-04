@@ -356,39 +356,7 @@ After: >>>
 ![1](https://raw.githubusercontent.com/Udom039/image/master/14958637_1158734990883468_812105052_n.png)
 •  Sample Code
 
-<!DOCTYPE html>
-<html>
-<head>
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
-<script> 
-$(document).ready(function(){
-    $("#flip").click(function(){
-        $("#panel").slideDown("slow");
-    });
-});
-</script>
- 
-<style> 
-#panel, #flip {
-    padding: 5px;
-    text-align: center;
-    background-color: #e5eecc;
-    border: solid 1px #c3c3c3;
-}
-
-#panel {
-    padding: 50px;
-    display: none;
-}
-</style>
-</head>
-<body>
- 
-<div id="flip">Click to slide down panel</div>
-<div id="panel">Hello world!</div>
-
-</body>
-</html>
+![1](https://raw.githubusercontent.com/Udom039/image/master/14958350_1158743234215977_1541999704_n.png)
 
 
 
@@ -418,36 +386,7 @@ After: >>>
 
 •  Sample Code
 
-<!DOCTYPE html>
-<html>
-<head>
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
-<script> 
-$(document).ready(function(){
-    $("#flip").click(function(){
-        $("#panel").slideUp("slow");
-    });
-});
-</script>
- 
-<style> 
-#panel, #flip {
-    padding: 5px;
-    text-align: center;
-    background-color: #e5eecc;
-    border: solid 1px #c3c3c3;
-}
+![1](https://raw.githubusercontent.com/Udom039/image/master/14972035_1158744520882515_1975269479_n.png)
 
-#panel {
-    padding: 50px;
-    display: none;
-}
-</style>
-</head>
-<body>
- 
-<div id="flip">Click to slide up panel</div>
-<div id="panel">Hello world!</div>
 
-</body>
-</html>
+Udom Neakaew 5730213039
