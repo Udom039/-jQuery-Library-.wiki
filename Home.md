@@ -1,5 +1,5 @@
 
-### **jQuery Effects**
+                        ### **jQuery Effects**
 
 
  วิธีการติดตั้ง
@@ -9,6 +9,8 @@
 
 2.
 ![1](https://farm6.staticflickr.com/5529/30744086055_cddf78a690_c.jpg)
+
+
 
 
 ## ** 1 .animate () - Effects, jQuery**
@@ -35,6 +37,10 @@ After: >>>
 ![2](https://farm6.staticflickr.com/5716/30622653531_58f40a98df_b.jpg)
 •Sample Code
 ![2](https://farm6.staticflickr.com/5685/30674398066_dfdf342fc8_b.jpg)
+
+
+
+
 
 
 ## **2 .delay () - Effects , jQuery**
@@ -65,6 +71,9 @@ After: >>>
  
 
 
+
+
+
 ## **3.fadeIn() - Effects , jQuery**
 
 
@@ -93,6 +102,9 @@ After: >>>
 
 
 
+
+
+
 ## **4 .fadeTo() - Effects , jQuery**
 
 
@@ -110,6 +122,9 @@ After: >>>
 
 •Sample Code
 ![1](https://farm6.staticflickr.com/5601/30410707760_1c9bbd3cea_b.jpg)
+
+
+
 
 
 
@@ -138,7 +153,11 @@ After: >>>
 ![1](https://farm6.staticflickr.com/5330/30410707870_1f540b5f4c_b.jpg)
 
 
-**## 6.show() - Effects , jQuery**
+
+
+
+
+## **6.show() - Effects , jQuery**
 
 
 •ตัวอย่างการใช้งานเบื้องต้น
@@ -163,7 +182,11 @@ After: >>>
 ![1](https://farm6.staticflickr.com/5450/30410708110_18a2783f62_b.jpg)
 
 
-**## 7 .slide Toggle () Effects , jQuery**
+
+
+
+
+## **7 .slide Toggle () Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -191,7 +214,10 @@ After: >>>
 
 
 
-**## 8 .stop () Effects , jQuery**
+
+
+
+## **8 .stop () Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -214,7 +240,9 @@ After: >>>
 
 
 
-**## 9 .queue() Effects , jQuery**
+
+
+## **9 .queue() Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -237,7 +265,11 @@ After: >>>
 ![1](https://farm6.staticflickr.com/5513/30076711863_9431c60c65_z.jpg)
  
 
-**## 10 .jQuery.fx.off - Effects , jQuery**
+
+
+
+
+## **10 .jQuery.fx.off - Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -258,7 +290,11 @@ After: >>>
 ![1](https://farm6.staticflickr.com/5788/30410708470_74e789c39e_b.jpg)
 
 
-**## 11.fadeOut() - Effects , jQuery**
+
+
+
+
+## **11.fadeOut() - Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
