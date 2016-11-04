@@ -13,7 +13,7 @@
 
 
 
-## ** 1 .animate () - Effects, jQuery**
+## ** 1. animate () - Effects, jQuery**
 
 •  ตัวอย่างการใช้งานเบื้องต้น
 
@@ -43,7 +43,7 @@ After: >>>
 
 
 
-## **2 .delay () - Effects , jQuery**
+## **2. delay () - Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -74,7 +74,7 @@ After: >>>
 
 
 
-## **3.fadeIn() - Effects , jQuery**
+## **3. fadeIn() - Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -105,11 +105,17 @@ After: >>>
 
 
 
-## **4 .fadeTo() - Effects , jQuery**
+## **4. fadeTo() - Effects , jQuery**
 
 
 •ตัวอย่างการใช้งานเบื้องต้น
-.fadeTo() เป็นการใช้ Effects กับ .fadeTo() ใช้ในการปรับหรือแสดงความชัดของ element ที่อ้างถึง ในรูปแบบต่าง ๆ  ตัวอย่างเมื่อเรา กด Click this paragraph to see it fade จะเห็นถึงการเปลี่ยนแปลง
+
+   .fadeTo() เป็นการใช้ Effects กับ .fadeTo() ใช้ในการปรับหรือแสดงความชัดของ element ที่อ้างถึง ในรูปแบบต่าง ๆ  ตัวอย่างเมื่อเรา กด Click this paragraph to see it fade จะเห็นถึงการเปลี่ยนแปลง
+
+fadeTo() เป็นเมธอดที่ยอมให้เปลี่ยนแปลงไปยังค่าความโปร่งใส (opacity : มีค่าระหว่าง 0 และ 1).มีรูปแบบไวยากรณ์การใช้งาน ดังนี้
+$(selector).fadeTo(speed,opacity,callback);
+
+พารามิเตอร์ speed ใช้ในการกำหนดเวลาของการเปลี่ยนแปลง กำหนดค่าได้เป็น 3 ค่าคือ "slow", "fast", หรือ มิลลิวินาที และ opacity คือความโปร่งใส กำหนดค่า ได้ ระหว่าง 0 และ 1 ส่วน callback คือฟังก์ชั่นที่จะให้ทำงานหลังจากที่เมธอด fadeTo() ทำงานเสร็จแล้ว ดังตัวอย่าง
 
 •หน้าจอการแสดงผลลัพธ์
 
@@ -128,7 +134,7 @@ After: >>>
 
 
 
-## **5 .hide() - Effects , jQuery**
+## **5. hide() - Effects , jQuery**
 
 
 •ตัวอย่างการใช้งานเบื้องต้น
@@ -157,7 +163,7 @@ After: >>>
 
 
 
-## **6.show() - Effects , jQuery**
+## **6. show() - Effects , jQuery**
 
 
 •ตัวอย่างการใช้งานเบื้องต้น
@@ -186,7 +192,7 @@ After: >>>
 
 
 
-## **7 .slide Toggle () Effects , jQuery**
+## **7. slide Toggle () Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -217,11 +223,17 @@ After: >>>
 
 
 
-## **8 .stop () Effects , jQuery**
+## **8. stop () Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
 	.stop() เป็นการใช้ Effects กับ .stop() ใช้หยุด stop การเคลื่อนไหวของ effects ที่กำลังทำงานอยู่ในขณะนั้น หน้าจอการแสดงผลลัพธ์ ตัวอย่างมีปุ่ม3ปุ่ม Go,Stop,Back ถ้ากดGo กล่องสี่เหลี่ยมจะเลื่อนไปด้านหน้า กดStopจะหยุดกดBack กล่องสี่เหลี่ยมจะถอยกลับมา
+
+เมธอด stop() ใช้ในการหยุดแอนนิเมชั่นหรือเอฟเฟคก่อนที่มันจะจบ โดยเมธอดนี้สามารถใช้ได้กับทุก jQuery effect functions ซึ่งครอบคลุม sliding, fading และ animations มีรูปแบบดังนี้
+
+$(selector).stop(stopAll,goToEnd);
+
+พารามิเตอร์ stopAll เป็นออปชั่น ใช้กำหนดคิวของแอนนิเมชั่นที่จะให้หยุดหรือไมหยุด ค่าดีฟอลค์คือ false ซึ่งมีความหมายว่า แอนนิเมชั่นที่แอคทีฟเท่านั้นจะหยุด ส่วนที่อยู่ในคิวก็จะแสดงตามลำดับ พารามิเตอร์ goToEnd เป็นออปชั่นเช่นเดียวกัน ใช้สั่งให้แอนนิเมชั่นที่กำลังแสดงหยุดทันที ค่าดีฟอลต์คือ false ดังนั้นตามปกติ เมธอด stop() จะทำให้แอนนิเมชั่นที่กำลังแสดงหยุดการทำงาน เมื่อเราเลือกที่อิลิเมนต์ที่กำหนด ตัวอย่างข้างล่างแสดงการหยุดแอนนิเมชั่น ด้วยเมธอด stop()
 
 •  หน้าจอการแสดงผลลัพธ์
 
@@ -242,7 +254,7 @@ After: >>>
 
 
 
-## **9 .queue() Effects , jQuery**
+## **9. queue() Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -269,7 +281,7 @@ After: >>>
 
 
 
-## **10 .jQuery.fx.off - Effects , jQuery**
+## **10. jQuery.fx.off - Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -294,7 +306,7 @@ After: >>>
 
 
 
-## **11.fadeOut() - Effects , jQuery**
+## **11. fadeOut() - Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -323,3 +335,119 @@ After: >>>
 ![1](https://farm6.staticflickr.com/5458/30076712133_0bd2bc8f7b_b.jpg)
 
 
+## **11. slideDown() - Effects , jQuery**
+
+•  ตัวอย่างการใช้งานเบื้องต้น
+
+slideDown() เป็นเมธอดที่ใช้ในการเลื่อนอิลิเมนต์ในหน้าเว็บเพจลง มีรูปแบบดังนี้
+
+$(selector).slideDown(speed,callback);
+
+โดยพารามิเตอร์ speed และ callback เป็นทางเลือก (option) ซึ่งจะมีไม่มีก็ได้ speed เป็นการกำหนดเวลาที่จะให้อิลิเมนต์นั้นแสดงเอฟเฟค สามารถกำหนดได้ 3 ค่าคือ slow, fast,มิลลิวินาที ส่วน callback คือฟังก์ชั่นที่จะให้ทำงานหลังจากที่เมธอด slideDown ทำงานเสร็จแล้ว
+
+•  หน้าจอการแสดงผลลัพธ์
+
+Before : >>>	
+
+![1](https://raw.githubusercontent.com/Udom039/image/master/14958827_1158733354216965_417933593_n.png)
+
+After: >>> 
+
+![1](https://raw.githubusercontent.com/Udom039/image/master/14958637_1158734990883468_812105052_n.png)
+•  Sample Code
+
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+<script> 
+$(document).ready(function(){
+    $("#flip").click(function(){
+        $("#panel").slideDown("slow");
+    });
+});
+</script>
+ 
+<style> 
+#panel, #flip {
+    padding: 5px;
+    text-align: center;
+    background-color: #e5eecc;
+    border: solid 1px #c3c3c3;
+}
+
+#panel {
+    padding: 50px;
+    display: none;
+}
+</style>
+</head>
+<body>
+ 
+<div id="flip">Click to slide down panel</div>
+<div id="panel">Hello world!</div>
+
+</body>
+</html>
+
+
+
+
+
+
+## **12. slideUp() - Effects , jQuery**
+
+•  ตัวอย่างการใช้งานเบื้องต้น
+
+slideUp() เป็นเมธอดที่ใช้ในการเลื่อนอิลิเมนต์ในหน้าเว็บเพจขึ้น มีรูปแบบดังนี้
+
+$(selector).slideUp(speed,callback);
+
+โดยพารามิเตอร์ speed และ callback เป็นทางเลือก (option) ซึ่งจะมีไม่มีก็ได้ speed เป็นการกำหนดเวลาที่จะให้อิลิเมนต์นั้นแสดงเอฟเฟค สามารถกำหนดได้ 3 ค่าคือ slow, fast,มิลลิวินาที ส่วน callback คือฟังก์ชั่นที่จะให้ทำงานหลังจากที่เมธอด slideDown ทำงานเสร็จแล้ว 
+
+•  หน้าจอการแสดงผลลัพธ์
+
+Before : >>>	
+
+![1](https://raw.githubusercontent.com/Udom039/image/master/14958637_1158734990883468_812105052_n.png)
+
+
+After: >>> 
+
+![1](https://raw.githubusercontent.com/Udom039/image/master/14958827_1158733354216965_417933593_n.png)
+
+•  Sample Code
+
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+<script> 
+$(document).ready(function(){
+    $("#flip").click(function(){
+        $("#panel").slideUp("slow");
+    });
+});
+</script>
+ 
+<style> 
+#panel, #flip {
+    padding: 5px;
+    text-align: center;
+    background-color: #e5eecc;
+    border: solid 1px #c3c3c3;
+}
+
+#panel {
+    padding: 50px;
+    display: none;
+}
+</style>
+</head>
+<body>
+ 
+<div id="flip">Click to slide up panel</div>
+<div id="panel">Hello world!</div>
+
+</body>
+</html>
