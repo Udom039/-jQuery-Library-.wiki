@@ -1,5 +1,5 @@
 
-## **jQuery Effects**
+ **jQuery Effects**
 
 
  วิธีการติดตั้ง
