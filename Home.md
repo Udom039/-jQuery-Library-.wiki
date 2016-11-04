@@ -5,13 +5,15 @@
  วิธีการติดตั้ง
 
 1.เลือก NuGet Package manager
+
 2.เลือก Manage NuGet Package for Solution
 
+3.ทำการ Search หา jQuery Effects
 
-1. 
+4.เลือก jQuery.UI.combined แล้วทำการ Install
 ![1](https://farm6.staticflickr.com/5539/30655904141_56502e9cdf_c.jpg)
 
-2.
+5.เลือก jQuery แล้วทำการ Install
 ![1](https://farm6.staticflickr.com/5529/30744086055_cddf78a690_c.jpg)
 
 
