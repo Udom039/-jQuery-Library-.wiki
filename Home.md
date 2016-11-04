@@ -335,7 +335,7 @@ After: >>>
 ![1](https://farm6.staticflickr.com/5458/30076712133_0bd2bc8f7b_b.jpg)
 
 
-## **11. slideDown() - Effects , jQuery**
+## **12. slideDown() - Effects , jQuery**
 
 •  ตัวอย่างการใช้งานเบื้องต้น
 
@@ -363,7 +363,7 @@ After: >>>
 
 
 
-## **12. slideUp() - Effects , jQuery**
+## **13. slideUp() - Effects , jQuery**
 
 •  ตัวอย่างการใช้งานเบื้องต้น
 
@@ -389,4 +389,10 @@ After: >>>
 ![1](https://raw.githubusercontent.com/Udom039/image/master/14972035_1158744520882515_1975269479_n.png)
 
 
-Udom Neakaew 5730213039
+Thospol  Hamna    5730213039
+Udom     Neakaew  5730213039
+Jasada   Homkhaw  5730213070
+Witsanu  Petnoi   5730213071
+Aekawan  Klapson  5730213083
+Boonyarit Boripan 5730213084
+Krisron  singsom  5730213086
