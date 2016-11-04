@@ -37,7 +37,7 @@ After: >>>
 ![2](https://farm6.staticflickr.com/5685/30674398066_dfdf342fc8_b.jpg)
 
 
-**## 2 .delay () - Effects , jQuery**
+## **2 .delay () - Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -65,7 +65,7 @@ After: >>>
  
 
 
-**## 3.fadeIn() - Effects , jQuery**
+## **3.fadeIn() - Effects , jQuery**
 
 
 •  ตัวอย่างการใช้งานเบื้องต้น
@@ -93,7 +93,7 @@ After: >>>
 
 
 
-**## 4 .fadeTo() - Effects , jQuery**
+## **4 .fadeTo() - Effects , jQuery**
 
 
 •ตัวอย่างการใช้งานเบื้องต้น
@@ -113,7 +113,7 @@ After: >>>
 
 
 
-**## 5 .hide() - Effects , jQuery**
+## **5 .hide() - Effects , jQuery**
 
 
 •ตัวอย่างการใช้งานเบื้องต้น
