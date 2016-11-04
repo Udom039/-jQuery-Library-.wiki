@@ -4,7 +4,11 @@
 
  วิธีการติดตั้ง
 
-1.
+1.เลือก NuGet Package manager
+2.เลือก Manage NuGet Package for Solution
+
+
+1. 
 ![1](https://farm6.staticflickr.com/5539/30655904141_56502e9cdf_c.jpg)
 
 2.
