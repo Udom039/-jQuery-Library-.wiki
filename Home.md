@@ -16,6 +16,7 @@
    animate() คือ คำสั่งของ jQuery ในหมวดของ Effects มีไว้สำหรับการสร้าง Animation หรือสร้างการเคลื่อนไหวให้กับ Elements ต่าง ๆ ที่ต้องการ ตัวอย่างเป็นการใช้ event กับ animate เพื่อควบคุมการทำงาน และการเคลื่อนไหว
 
 ภาพรวมของ animate()
+
 1. ใช้คำสั่ง $('[Target_Element]').animate({'[Direction]':'[Value]'}) สำหรับการสร้าง Animate 
 
 2. Elements ที่จะมาสร้าง Elements นั้นแนะนำให้กำหนด CSS Attribute Position เป็น Relative
