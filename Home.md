@@ -2,7 +2,7 @@
 #  jQuery Effects
 
 
-### วิธีการติดตั้ง
+### วิธีการติดตั้ง jQuery Effects
 
 1.เลือก NuGet Package manager
 
