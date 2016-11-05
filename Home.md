@@ -21,7 +21,7 @@
 
 ## ** 1. animate () - Effects, jQuery**
 
-•  ตัวอย่างการใช้งานเบื้องต้น
+# •  ตัวอย่างการใช้งานเบื้องต้น
 
 animate() คือ คำสั่งของ jQuery ในหมวดของ Effects มีไว้สำหรับการสร้าง Animation หรือสร้างการเคลื่อนไหวให้กับ Elements ต่าง ๆ ที่ต้องการ ตัวอย่างเป็นการใช้ event กับ animate เพื่อควบคุมการทำงาน และการเคลื่อนไหว
 
@@ -35,13 +35,13 @@ animate() คือ คำสั่งของ jQuery ในหมวดขอ�
 
 4. หากต้องการเลื่อนด้านบน และด้านล่างให้กำหนด Direction เป็น Top
 
-•  หน้าจอการแสดงผลลัพธ์
+# •  หน้าจอการแสดงผลลัพธ์
 
 Before : >>>	
 ![2](https://farm6.staticflickr.com/5539/30622653441_118ab78fa1_b.jpg)
 After: >>> 
 ![2](https://farm6.staticflickr.com/5716/30622653531_58f40a98df_b.jpg)
-•Sample Code
+# •  Sample Code
 ![2](https://farm6.staticflickr.com/5685/30674398066_dfdf342fc8_b.jpg)
 
 
@@ -52,7 +52,7 @@ After: >>>
 ## **2. delay () - Effects , jQuery**
 
 
-•  ตัวอย่างการใช้งานเบื้องต้น
+# •  ตัวอย่างการใช้งานเบื้องต้น
 
 delay() เป็นการใช้ Effects กับ .delay() สำหรับ delay() ตั้งค่าตัวจับเวลาเพื่อหน่วงเวลาการทำงานของรายการคิวถัดไป ตัวอย่างเป็นการใช้ event กับ delay เพื่อ delay หรือหน่วงเวลา
 
@@ -62,7 +62,7 @@ delay() เป็นการใช้ Effects กับ .delay() สำหร�
 
 2. ใช้งานร่วมกับคำสั่ง Effects อื่น ๆ เช่น fadeIn(), fadeOut(), slideUp() หรือ slideDown() เป็นต้น
 
-•  หน้าจอการแสดงผลลัพธ์
+# •  หน้าจอการแสดงผลลัพธ์
 
 Before : >>>	
 ![1](https://farm6.staticflickr.com/5784/30674398156_0ed255f3a1_b.jpg)
@@ -73,7 +73,7 @@ After: >>>
 
 ![1](https://farm6.staticflickr.com/5784/30674398156_0ed255f3a1_b.jpg)
 
-•  Sample Code
+# •  Sample Code
 ![1](https://farm6.staticflickr.com/5546/30674398476_3903ed5035_b.jpg)
  
 
